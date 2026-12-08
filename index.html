@@ -49,7 +49,7 @@
                 My name is Doyoung Kim, and I am a PhD student at <a href="https://cs.nyu.edu/home/">NYU CS</a>, advised by Prof. <a href="https://sherryy.github.io/">Sherry Yang</a>. Prior to this, I completed my MS at <a href="http://gsai.kaist.ac.kr/">KAIST AI</a> under Prof. <a href="https://seominjoon.github.io/">Minjoon Seo</a>. Before studying AI, I completed my BS in Mathematics & Computer Science (double major) at KAIST.
               </p>
               <p>
-                <i>I am currently interested in understanding and improving agentic capabilities of (large) neural networks in language and robotics fields, including reasoning, planning, and test-time adaptation.</i>
+                <i>I study reinforcement learning for self-improving agents whose rewards pay off over a full lifecycle rather than a single context window, including scenarios in math, coding, robotics and so on.</i>
               </p>
               <p style="text-align:center">
                 <a href="mailto:doyoungkim@nyu.edu">Email</a> &nbsp/&nbsp
@@ -57,7 +57,7 @@
                 <a href="https://x.com/doyoungkim_ml" target="_blank">X</a> &nbsp/&nbsp
                 <a href="https://github.com/doyoungkim-ml" target="_blank">Github</a> &nbsp/&nbsp
                 <a href="https://www.linkedin.com/in/doyoung-kim-870a141a2/" target="_blank">LinkedIn</a> &nbsp/&nbsp
-                <a href="files/Resume_Doyoung_Kim.pdf" target="_blank">CV</a>
+                <a href="files/resume.pdf" target="_blank">CV</a>
               </p>
             </td>
             <td style="padding:2.5%;width:40%;max-width:40%">
@@ -69,42 +69,19 @@
         <table style="padding-bottom:20px;width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
             <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Specific Research Interest</heading>
+              <heading>Research</heading>
 
               <p>
-                I believe mentorship and collaboration are essential parts of a research journey. They are mutually beneficial: mentees can learn and grow, while mentors gain new perspectives and become better researchers and collaborators.
+                I am interested in training agents with RL on rewards that pay off over a full lifecycle rather than a single context window, which is the regime needed for ambitious long-horizon work such as open-ended research, continual self-improvement, and embodied control. Existing approaches either (1) keep weights frozen and only edit prompts, memory, or code, so the self-improvement policy itself never gets better, or (2) run RL inside a single context window, which optimizes myopic per-episode rewards and cannot credit actions whose payoff arrives many episodes later.
               </p>
 
               <p>
-                I currently have several potential research projects that I would be excited to mentor students on:
-              </p>
-              <ul>
-                <li>
-                  Training LLMs on challenging tasks, such as
-                  MLE-bench
-                  <a href="https://github.com/openai/mle-bench" target="_blank">[ref]</a>
-                  and Terminal-Bench
-                  <a href="https://github.com/harbor-framework/terminal-bench" target="_blank">[ref]</a>,
-                  primarily using verl
-                  <a href="https://github.com/verl-project/verl" target="_blank">[ref]</a>.
-                </li>
-                <li>Test-time training <a href="https://yueatsprograms.github.io/" target="_blank">[ref]</a> for large models, including world models and LLMs.</li>
-                <li>
-                  Code as Policy
-                  <a href="https://research.nvidia.com/labs/gear/enpire/" target="_blank">[ref]</a>.
-                </li>
-                <li>
-                  Code as Reward
-                  <a href="https://arxiv.org/abs/2310.12931" target="_blank">[ref]</a>.
-                </li>
-              </ul>
-
-              <p>
-                If you have the background to pursue ML research, please <a href="mailto:doyoungkim@nyu.edu">email me</a>. I would be happy to discuss potential projects and mentorship opportunities.
+                In <a href="https://arxiv.org/abs/2611.16409" target="_blank">Experience-Handoff RL</a>, we took an initial step by treating an agent's memory handoffs inside a fixed harness as RL actions credited by the downstream delta reward they cause on later attempts. More broadly, I am interested in scaling credit assignment to agents that evolve their own state and harnesses across episodes, and in overcoming reward sparsity on long-horizon reasoning, research, and robotics tasks.
               </p>
 
               <p>
-                I also welcome students who are new to ML research but eager to learn.
+                Beyond capability, I believe full-lifecycle rewards also pay off for long-term reliability and security. Optimizing over a single episode encourages myopic shortcuts because the agent never faces downstream consequences, whereas credit over an agent's full lifecycle naturally favors sustained, trustworthy behavior.
+              </p>
             </td>
           </tr>
         </tbody></table>
@@ -112,7 +89,7 @@
         <table style="padding-bottom:20px;width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
             <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Publications</heading>
+              <heading>Selected Publications</heading>
 
               <p>
                 Please see my <a href="https://www.semanticscholar.org/author/Doyoung-Kim/2180527259" target="_blank">Semantic Scholar</a> or
@@ -156,7 +133,26 @@
             </td>
           </tr>
 
-          <!-- TSLM Paper -->
+          <!-- Modified divider with only clickable text -->
+          <tr>
+            <td colspan="2" style="text-align: center; padding: 20px;">
+              <div style="position: relative; padding: 10px 0;">
+                <hr style="border: none; border-top: 1px solid #ddd; margin: 0;">
+                <span onclick="toggleOlderPubs()" 
+                      style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); 
+                             background-color: white; padding: 0 15px; color: #888; font-size: 14px;
+                             cursor: pointer;">
+                  Show All Publications
+                </span>
+              </div>
+            </td>
+          </tr>
+
+          <tr id="olderPubs" style="display: none;">
+            <td colspan="2">
+              <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;">
+                <!-- Add your older publications here following the same format -->
+                           <!-- TSLM Paper -->
           <tr>
             <td style="width:30%;vertical-align:top">
               <div class="one">
@@ -342,25 +338,7 @@
             </td>
           </tr>
 
-          <!-- Modified divider with only clickable text -->
-          <tr>
-            <td colspan="2" style="text-align: center; padding: 20px;">
-              <div style="position: relative; padding: 10px 0;">
-                <hr style="border: none; border-top: 1px solid #ddd; margin: 0;">
-                <span onclick="toggleOlderPubs()" 
-                      style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); 
-                             background-color: white; padding: 0 15px; color: #888; font-size: 14px;
-                             cursor: pointer;">
-                  Show All Publications
-                </span>
-              </div>
-            </td>
-          </tr>
 
-          <tr id="olderPubs" style="display: none;">
-            <td colspan="2">
-              <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;">
-                <!-- Add your older publications here following the same format -->
                 <tr>
                   <td style="width:30%;vertical-align:top">
                     <div class="one">

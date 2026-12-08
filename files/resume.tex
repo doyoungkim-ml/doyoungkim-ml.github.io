@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{marvosym}
+\usepackage{xcolor}
+
+\titleformat{\section}{\Large\bfseries\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{1.5ex plus 1ex minus .2ex}{1.3ex plus .2ex}
+
+\titleformat{\subsection}{\large\bfseries\raggedright}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{1.25ex plus 1ex minus .2ex}{1ex plus .2ex}
+
+\newcommand{\entry}[2]{%
+  \noindent\textbf{#1}\hfill\textit{#2}\par
+  \vspace{0.3em}
+}
+
+\newcommand{\subentry}[2]{%
+  \noindent#1\hfill#2\par
+  \vspace{0.3em}
+}
+
+% Tag styling command
+\definecolor{tagcolor}{RGB}{70, 70, 70}
+\newcommand{\tags}[1]{\\\textcolor{tagcolor}{\footnotesize\textit{Tags: #1}}}
+
+\setlist[itemize]{leftmargin=8.5mm,labelsep=0.5em,nosep,itemsep=0.25em,after=\vspace{0.5em}}
+
+\begin{document}
+
+\begin{center}
+\huge\textbf{Doyoung Kim}
+
+\vspace{0.5em}
+
+\small
+ \faEnvelope\ \href{mailto:doyoungkim@nyu.edu}{doyoungkim@nyu.edu} /
+\Mundus\ \href{https://doyoungkim-ml.github.io}{https://doyoungkim-ml.github.io}/ 
+\faTwitter\ \href{https://x.com/doyoungkim_ml}{@doyoungkim\_ml}
+% / \faPhone\ +1 (646) 544-3605
+
+
+\vspace{0.5em}
+Room 342 @ 60 5th Ave, New York, NY, 10011
+
+
+
+\vspace{0.5em}
+
+\textit{General intelligence in langauge and robotics}
+\end{center}
+
+\section{Education}
+\entry{CS Department at the Courant Institute, NYU}{Sep 2025 -- May 2029 (expected)}
+\subentry{PhD, Research in world model, language and robotics}{New York, NY}
+\subentry{Advisor: \href{https://sherryy.github.io/}{Sherry Yang}}
+
+\entry{Kim Jaechul Graduate School of AI, KAIST}{Feb 2023 -- Aug 2025}
+\subentry{MS, Research in planning and reasoning of LLM}{Seoul, South Korea}
+\subentry{Advisor: \href{https://seominjoon.github.io/}{Minjoon Seo}}
+
+\entry{Department of Mathematical Sciences, KAIST}{Feb 2017 -- Aug 2022\footnote{Leave of absence for mandatory military service, Jan 2018 -- Sep 2019}}
+\subentry{BS in Mathematics and Computer Science (Double Major)}{Daejeon, South Korea}
+\entry{Gyeonggi Science High School for the Gifted}{Feb 2014 -- Dec 2016}
+\subentry{Mathematics major}{Suwon, South Korea}
+
+\section{Research Experience}
+\entry{Config Intelligence}{Mar 2025 -- Sep 2025}
+\subentry{Research intern, Better policy model for robotics}{Seoul, South Korea}
+\subentry{Employer: \href{https://seominjoon.github.io/}{Minjoon Seo}}
+
+\entry{KAIST AI Research Intern (KAIRI)}{Mar 2022 -- Feb 2023}
+\subentry{Research intern, Zero-shot instruction following language models}{Seoul, South Korea}
+\subentry{Employer: \href{https://seominjoon.github.io/}{Minjoon Seo}}
+
+\section{Publications}
+\textit{$*$ denotes equal contributions. See \href{https://scholar.google.com/citations?user=PJR9ogMAAAAJ}{Google Scholar} or \href{https://www.semanticscholar.org/author/Doyoung-Kim/2180527259}{Semantic Scholar} for the full publications.}
+\subsection{Preprint:}
+\begin{itemize}
+    \item[{[P2]}] \textbf{Doyoung Kim}, Byeongguk Jeon, Kailin Zhang, Sherry Yang. ``Experience-Handoff Reinforcement Learning for Recursive Self-Improvement." Submitted to ICLR 2027
+    \item[{[P1]}] \textbf{Doyoung Kim}, Jongwon Lee, Jinho Park, Jaehyeok Doo, Minjoon Seo. ``How language models extrapolate outside the training data: A case study in Textualized Gridworld." NeurIPS Compositional Learning Workshop 2024.
+    % \tags{LLMs, Generalization, Reasoning}
+\end{itemize}
+\subsection{Peer-Reviewed Conference Papers:}
+
+\begin{itemize}
+    \item[{[C9]}] \textbf{Doyoung Kim*}, Jaehyeok Doo*, Minjoon Seo. ``TSLM: Tree Structured Language Modeling for Divergent thinking." ICLR 2026.
+    % \tags{LLMs, Reasoning, Inference-Time Compute}
+    
+    \item[{[C8]}] Hyeonbin Hwang, \textbf{Doyoung Kim}, Seungwon Kim, Seonghyeon Ye, Minjoon Seo. ``Self-Explore to Avoid the Pit: Improving the Reasoning Capabilities of Language Models with Fine-grained Rewards." EMNLP Findings, 2024.
+    % \tags{LLMs, Reasoning, Reinforcement Learning}
+    
+    \item[{[C7]}] Hyunji Lee*, \textbf{Doyoung Kim}*, Jihoon Jun, Sejune Joo, Joel Jang, Kyoung-Woon On, Minjoon Seo. ``Semiparametric Token-Sequence Co-Supervision." ACL, 2024.
+    % \tags{LLMs, Retrieval, Representation Learning}
+    
+    \item[{[C6]}] Hyunji Lee, Sejune Joo, Chaeeun Kim, Joel Jang, \textbf{Doyoung Kim}, Kyoung-Woon On, Minjoon Seo. ``How Well Do Large Language Models Truly Ground?" NAACL, 2024.
+    % \tags{LLMs, Trustworthy, Evaluation}
+    
+    \item[{[C5]}] Seonghyeon Ye*, \textbf{Doyoung Kim}*, Sungdong Kim, Hyeonbin Hwang, Seungwon Kim, Yongrae Jo, James Thorne, Juho Kim, Minjoon Seo. ``FLASK: Fine-grained Language Model Evaluation based on Alignment Skill Sets." \textbf{ICLR Spotlight, 2024}.
+    % \tags{LLMs, Evaluation, Alignment, Benchmarks}
+    
+    \item[{[C4]}] Seungwon Kim, Sejune Joo, \textbf{Doyoung Kim}, Joel Jang, Seonghyeon Ye, Jaemin Shin, Minjoon Seo. ``The CoT Collection: Improving Zero-shot and Few-shot Learning of Language Models via Chain-of-Thought Fine-Tuning." EMNLP, 2024.
+    % \tags{LLMs, Reasoning, Chain-of-Thought, Few-shot Learning}
+    
+    \item[{[C3]}] Joel Jang, Seungwon Kim, Seonghyeon Ye, \textbf{Doyoung Kim}, Lajanugen Logeswaran, Moontae Lee, Kyungjae Lee, Minjoon Seo. ``Exploring the benefits of training expert language models over instruction tuning." ICML, 2023.
+    % \tags{LLMs, Task vector, Expert Models}
+    
+    \item[{[C2]}] Seonghyeon Ye, \textbf{Doyoung Kim}, Joel Jang, Joongbo Shin, Minjoon Seo. ``Guess the instruction! making language models stronger zero-shot learners." ICLR, 2023.
+    % \tags{LLMs, Zero-shot Learning}
+    
+    \item[{[C1]}] Seonghyeon Ye, Joel Jang, \textbf{Doyoung Kim}, Yongrae Jo, Minjoon Seo. ``Efficiently Enhancing Zero-Shot Performance of Instruction Following Model via Retrieval of Soft Prompt." EMNLP Findings, 2023.
+    % \tags{LLMs, Retrieval, Task vector}
+\end{itemize}
+
+
+\section{Projects}
+\textit{$*$ denotes equal contributions}
+
+\begin{itemize}
+    \item[{[Pr1]}] Seonghyeon Ye*, Yongrae Jo*, \textbf{Doyoung Kim}*, Sungdong Kim, Hyeonbin Hwang, Minjoon Seo. ``SelFee: Iterative Self-Revising LLM Empowered by Self-Feedback Generation." 2023.
+    % \tags{LLMs, Self-Improvement}
+\end{itemize}
+% \section{Technical Skills}
+% \noindent\textbf{Programming Languages:} Python
+
+% \noindent\textbf{Deep Learning Frameworks:} PyTorch (professional), JAX (intermediate)
+
+% \noindent\textbf{Other Tools:} Git, Singularity, CUDA, AWS
+
+\section{Invited Talks}
+\entry{CSCI-GA.2590 Natural Language Processing}{Oct 2026}
+\subentry{How recursive self improvement happens (and should happen) in the agentic era}{}
+\entry{National Information Society Agency (NIA)}{Jul 2024}
+\subentry{Fine-grained Evaluation for Generative AI}{}
+\entry{Adobe Research}{Aug 2023}
+\subentry{Fine-grained Evaluation for Generative AI}{}
+
+
+
+\section{Honors and Awards}
+
+\subsection{Scholarships:}
+\begin{itemize}
+    \item Henry M. MacCracken Fellowship Program (Sep 2025 - May 2029)
+\end{itemize}
+\subsection{Paper Awards:}
+\begin{itemize}
+    \item Honorable Mention, NeurIPS 2023 Workshop on Instruction Tuning and Instruction Following (FLASK [C5])
+\end{itemize}
+\subsection{Selected Awards:}
+
+\begin{itemize}
+    \item College Students Mathematics Competition, Korean Mathematical Society
+    \begin{itemize}
+        \item Silver medal, Mathematics Major Division (2020)
+        \item Bronze medal, Freshmen Division (2017)
+    \end{itemize}
+\end{itemize}
+
+\section{Teaching Experiences}
+\entry{CSCI-GA.2590 Natural Language Processing}{Sep 2026 - Dec 2026} 
+\subentry{TA}{}
+\entry{Upstage Boostcamp AI Tech}{Mar 2024 - Nov 2024} 
+\subentry{Machine Reading \& Comprehension TA}{}
+\entry{World Friends ICT Volunteer in Ethiopia}{Jul 2017 - Aug 2017} 
+\subentry{Coding TA for ICPC Ethiopian Regional Contest candidates in ASTU}{Adama, Ethiopia}
+
+
+\section{Professional Services}
+\subsection{Student Mentoring:}
+\begin{itemize}
+    % \item Thang Sian Kop (Feb 2026 - ), MS at NYU
+    % \item Lea Li (Feb 2026 - ), BS at NYU Courant
+    \item Steven Yu (Sep 2026 -), BS at NYU
+    \item Harshvardhan Mestha (Sep 2026 -), MS at NYU
+    \item Erfu Hai (June 2026 -), MS at NYU
+    \item Soham Joshi (June 2026 -), MS at NYU
+    \item Seungyoon Shin (Dec 2025 - Feb 2026), MLE at Upstage
+    \item Kailin Zhang (Oct 2025 - Sep 2026), MS at NYU Tandon
+    \item Jaehyeok Doo (Jul 2024 - Feb 2025), BS at UIUC, Now PhD at KAIST AI
+    \item Jihoon Jun (July 2023 - Dec 2023), BS at SNU, Now Quant Trader at Vacuum
+
+\end{itemize}
+
+% \subsection{Reviewer:}
+% \begin{itemize}
+%     \item ACL rolling reviews (2024, 2025)
+%     \item NeurIPS (2024)
+%     \item ICLR (2025, 2026)
+%     \item ICML (2025)
+
+% \end{itemize}
+
+\end{document}
