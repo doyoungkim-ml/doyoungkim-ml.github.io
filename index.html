@@ -49,7 +49,7 @@
                 My name is Doyoung Kim, and I am a PhD student at <a href="https://cs.nyu.edu/home/">NYU CS</a>, advised by Prof. <a href="https://sherryy.github.io/">Sherry Yang</a>. Prior to this, I completed my MS at <a href="http://gsai.kaist.ac.kr/">KAIST AI</a> under Prof. <a href="https://seominjoon.github.io/">Minjoon Seo</a>. Before studying AI, I completed my BS in Mathematics & Computer Science (double major) at KAIST.
               </p>
               <p>
-                <i>I study reinforcement learning for self-improving agents whose rewards pay off over a full lifecycle rather than a single context window, including scenarios in math, coding, robotics and so on.</i>
+                <i>I study lifelong reinforcement learning for continually adapting agents—extending credit beyond a single episode to an agent's full lifecycle across reasoning, software, embodied control, and long-term reliability.</i>
               </p>
               <p style="text-align:center">
                 <a href="mailto:doyoungkim@nyu.edu">Email</a> &nbsp/&nbsp
@@ -68,19 +68,54 @@
 
         <table style="padding-bottom:20px;width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
+            <td class="research-section" style="padding:20px;width:100%;vertical-align:middle">
+              <div class="research-heading">
+                <heading>Research</heading>
+                <span class="cite-hint">Hover underlined terms for references</span>
+              </div>
+
+              <p>
+                Modern AI agents are typically built around a sharp divide between training and frozen deployment. Once deployed, parameters stay fixed and adaptation is confined to temporary context windows or external notes. While external memory and tools are useful, relying on them alone cannot replace continual parameter adaptation: static post-training RL largely sharpens base-model distributions and hits <span class="cite-term" data-cite="passk" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">pass@k coverage limits</span>, and single-episode RL remains trapped in myopic, short-horizon optimization.
+              </p>
+
+              <p>
+                My research investigates lifelong reinforcement learning across an agent's full lifecycle, building on <span class="cite-term" data-cite="tta" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">test-time adaptation</span>, <span class="cite-term" data-cite="plasticity" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">neural plasticity</span>, and <span class="cite-term" data-cite="experience" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">experience-driven learning</span>. Rather than optimizing only isolated turn-by-turn actions (or <span class="cite-term" data-cite="in-context-metarl" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">meta-RL strictly in context</span>), I study how to pass <span class="cite-term" data-cite="lifecycle-credit" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">lifecycle credit</span> into outer-loop decisions—meta-actions such as <span class="cite-term" data-cite="persistent-memory" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">editing persistent memory</span>, <span class="cite-term" data-cite="tools-harnesses" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">evolving tools and agent harnesses</span>, refining <span class="cite-term" data-cite="world-models" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">internal world models and simulations</span>, <span class="cite-term" data-cite="scientific-problems" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">decomposing complex scientific problems</span>, and <span class="cite-term" data-cite="embodied-systems" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">co-adapting embodied systems</span>. In <span class="cite-term" data-cite="ehrl" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">Experience-Handoff RL</span>—alongside prior work on <span class="cite-term" data-cite="tree-exploration" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">structured tree exploration</span> and <span class="cite-term" data-cite="reasoning-rewards" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">fine-grained reasoning rewards</span>—we took a first step by training an agent to write persistent memory handoffs credited by their downstream effect on later attempts.
+              </p>
+
+              <p>
+                Looking further ahead, I see two deeper consequences of full-lifecycle RL beyond capability. First, long-term safety and reliability: optimizing strictly within a single session encourages <span class="cite-term" data-cite="reward-tampering" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">myopic shortcuts and reward tampering</span> because the agent never faces downstream consequences, whereas persistent multi-session credit naturally favors sustainable, trustworthy behavior while demanding careful checks against <span class="cite-term" data-cite="patient-scheming" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">patient scheming</span>. Second, <span class="cite-term" data-cite="pluralistic" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">pluralistic intelligence</span>: continual and <span class="cite-term" data-cite="modular-adaptation" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">modular parameter adaptation</span> opens a path toward diverse, specialized agents that co-adapt in <span class="cite-term" data-cite="multi-agent" tabindex="0" role="button" aria-haspopup="dialog" aria-expanded="false">non-stationary, open-ended multi-agent worlds</span> rather than relying on a single frozen monolith.
+              </p>
+            </td>
+          </tr>
+        </tbody></table>
+
+        <table style="padding-bottom:20px;width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr>
             <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research</heading>
+              <heading>Mentorship</heading>
 
               <p>
-                I am interested in training agents with RL on rewards that pay off over a full lifecycle rather than a single context window, which is the regime needed for ambitious long-horizon work such as open-ended research, continual self-improvement, and embodied control. Existing approaches either (1) keep weights frozen and only edit prompts, memory, or code, so the self-improvement policy itself never gets better, or (2) run RL inside a single context window, which optimizes myopic per-episode rewards and cannot credit actions whose payoff arrives many episodes later.
+                Currently my bandwidth for project mentorship is limited, so I may not be able to provide hands-on, intensive guidance. Because of this, I can mentor under one of two conditions:
               </p>
 
-              <p>
-                In <a href="https://arxiv.org/abs/2611.16409" target="_blank">Experience-Handoff RL</a>, we took an initial step by treating an agent's memory handoffs inside a fixed harness as RL actions credited by the downstream delta reward they cause on later attempts. More broadly, I am interested in scaling credit assignment to agents that evolve their own state and harnesses across episodes, and in overcoming reward sparsity on long-horizon reasoning, research, and robotics tasks.
-              </p>
+              <ol style="margin-top:4px;margin-bottom:8px;">
+                <li>Advising on a new project idea that you propose and drive.</li>
+                <li>Handing off existing project ideas to you, provided you can work independently with minimal supervision (i.e., at a semi-PhD level with strong implementation, brainstorming, and project lead experience).</li>
+              </ol>
 
               <p>
-                Beyond capability, I believe full-lifecycle rewards also pay off for long-term reliability and security. Optimizing over a single episode encourages myopic shortcuts because the agent never faces downstream consequences, whereas credit over an agent's full lifecycle naturally favors sustained, trustworthy behavior.
+                For <b>Condition 2</b>, in addition to strong PyTorch/Linux debugging, disciplined RL experiment design, and independent writing/project ownership, I look for track-specific fundamentals:
+              </p>
+
+              <ul style="margin-top:4px;margin-bottom:8px;">
+                <li><b>Lifelong Meta-RL &amp; Plasticity:</b> Open-weight LLM RL training (e.g., PPO/GRPO via VeRL, FSDP, or vLLM), multi-turn agentic harnesses and sandboxed verifiers (code, terminal, or formal math), and debugging delayed/off-policy credit assignment or test-time weight adaptation.</li>
+                <li><b>Long-Horizon Safety &amp; Reliability:</b> Agentic RL and safety evaluations, controlled red-teaming or specification-gaming testbeds, and isolating behavioral incentives across persistent multi-session environments.</li>
+                <li><b>Multi-Agent &amp; Non-Stationary RL:</b> Game theory and multi-agent RL under non-stationary opponents, variance reduction for noisy or delayed rewards, and scalable multi-agent simulation infrastructure.</li>
+                <li><b>Embodied World Models &amp; Physical Co-Design:</b> Physics simulation and robotic control (e.g., MuJoCo, Isaac Sim, robosuite/robocasa, continuous-control RL or VLAs), model-based RL or executable simulation loops, and morphology/control co-adaptation diagnostics.</li>
+              </ul>
+
+              <p>
+                If you are interested, please email <a href="mailto:doyoungkim@nyu.edu">doyoungkim@nyu.edu</a> with your CV, GitHub/papers, which condition (1 or 2) and track you are targeting, and either a short pitch (for 1) or evidence of independent RL/systems leadership (for 2). For Condition 2, I follow up with a short Socratic research-design Q&amp;A on the target project to evaluate fit.
               </p>
             </td>
           </tr>

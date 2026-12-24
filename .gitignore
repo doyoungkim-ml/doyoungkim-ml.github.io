@@ -1,3 +1,9 @@
 AGENTS.md
 CLAUDE.md
 .orchestrator
+*.out
+*.aux
+*.log
+*.synctex.gz
+*.fls
+*.fdb_latexmk
